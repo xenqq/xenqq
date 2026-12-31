@@ -16,5 +16,3 @@ Full-stack developer in Davao City, Philippines. I build with Laravel and React,
 
 **Tools**<br>
 `Docker` `Linux` `Git`
-
-Currently learning to build AI agents.
