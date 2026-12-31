@@ -14,5 +14,5 @@ Full-stack developer in Davao City, Philippines. I build with Laravel and React,
 **Data**<br>
 `MySQL` `PostgreSQL` `Redis` `Python` `ETL`
 
-**Tools**<br>
-`Docker` `Linux` `Git`
+**Cloud and tools**<br>
+`AWS` `Cloudflare Tunnel` `Docker` `Linux` `Git`
